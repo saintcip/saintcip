@@ -108,17 +108,16 @@ jQuery(function ($) {
 									'<div class="pgi-title-row">' +
 										'<div class="pgi-title">' + name + '</div>' +
 										(date ? '<span class="pgi-date">' + date + '</span>' : '') +
+										(tag ?
+											'<div class="pgi-categories-wrap"><span class="pgi-category">' + tag + '</span></div>'
+										: '') +
 									'</div>' +
-									(tag ?
-										'<div class="pgi-categories-wrap"><span class="pgi-category">' + tag + '</span></div>'
-									: '') +
 								'</div>' +
-								'<span class="pgi-case-study-btn">Case Study</span>' +
 							'</div>' +
-							((role || desc) ?
+							(desc ?
 								'<p class="pgi-desc">' +
-									(role ? '<span class="pgi-desc-role">Role: ' + role + '</span>' : '') +
-									(desc ? '<span class="pgi-desc-text">' + desc + '</span>' : '') +
+																		(desc ? '<span class="pgi-desc-text">' + desc + '</span>' : '') +
+									' <span class="pgi-see-more">See more</span>' +
 								'</p>'
 							: '') +
 						'</div>' +

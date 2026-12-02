@@ -1252,3 +1252,60 @@
 .tools-section .skills-throwable-scene {
 	margin-top: 30px;
 }
+
+/* ---- Tighter spacing around "Case Studies" and "Fun Fact About Me" (2026-12-02) ----
+   Above Case Studies: the "14+ years..." paragraph's 5.5% bottom margin +
+   About's bottom padding + Case Studies' top padding stacked into a huge gap.
+   Below the grid: Fun Fact's default 80px section padding + 40px group margin
+   + Case Studies' bottom padding did the same. Kept ~30px between each block.
+   #tools-outer-section has a negative margin-top (see above), so the fun-fact
+   section keeps matching bottom padding so the two don't overlap. */
+.about-section p.skills-intro-paragraph {
+	margin-bottom: 0 !important;
+}
+#about-outer-section {
+	padding-bottom: 0 !important;
+}
+#portfolio-outer-section {
+	padding-top: 70px !important; /* was 30px; raised 2026-12-02 so "Case Studies" isn't too close to the paragraph above */
+	padding-bottom: 0 !important;
+}
+#fun-fact-outer-section {
+	padding-top: 30px;
+	padding-bottom: calc(35px + 3.9vw);
+}
+@media (max-width: 768px) {
+	#fun-fact-outer-section {
+		padding-bottom: calc(35px + 3.25vw);
+	}
+}
+#fun-fact-outer-section .skills-detail-group {
+	margin-top: 0;
+}
+
+/* ---- "See more" at the end of each card's description (2026-12-02) ----
+   Replaces the old outlined "Case Study" button (removed from portfolio.js).
+   Bold white; it's a plain span inside the card, so clicking it uses the
+   card's existing click handler (leaving popup -> Behance link). */
+#portfolio-grid .pgi-see-more {
+	font-weight: 700;
+	color: #FFF;
+	opacity: 1;
+	white-space: nowrap;
+	cursor: pointer;
+	text-decoration: none;
+}
+#portfolio-grid .pgi-see-more:hover {
+	text-decoration: underline;
+}
+
+/* ---- Category/subtitle (e.g. "UI/UX Design") moved onto the title row, far right (2026-12-02) ----
+   The tag now lives inside .pgi-title-row (see portfolio.js); margin-left:auto
+   pushes it to the right edge. Title keeps shrinking/ellipsis if space is tight. */
+#portfolio-grid .pgi-title-row .pgi-categories-wrap {
+	margin: 0 0 0 auto !important;
+	padding: 0;
+	flex-shrink: 0;
+	white-space: nowrap;
+	grid-column: auto;
+}
