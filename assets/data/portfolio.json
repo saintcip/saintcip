@@ -1,13 +1,13 @@
 [
   {
-    "id": 0,
-    "image": "assets/img/portfolio/0.png",
-    "name": "Sharp Studio",
+    "id": 21,
+    "image": "assets/img/portfolio/jett.png",
+    "name": "JETT",
     "date": "2026",
-    "role": "UI/UX design, end to end",
-    "description": "I designed the UI and UX of a client dashboard built to strengthen customer loyalty and retention.",
-    "tag": "UI/UX Design",
-    "link": "https://www.behance.net/gallery/240782103/UiUx-Dashboard-Sharp"
+    "role": "Creative director, brand & native app UI/UX",
+    "description": "As creative director, I designed the JETT brand and am coordinating the UI/UX of its native mobile app.",
+    "tag": "Brand Identity & App UI/UX",
+    "link": "https://www.behance.net/gallery/256965397/JETT-Logo-Design-UIUX"
   },
   {
     "id": 1,
@@ -18,6 +18,16 @@
     "description": "I designed the UI for a multi-chain Web3 investment platform, along with a complete NFT collection.",
     "tag": "Web Design",
     "link": "https://www.behance.net/gallery/243978655/UiUx-Web3-Nakamoto-Capital"
+  },
+  {
+    "id": 0,
+    "image": "assets/img/portfolio/0.png",
+    "name": "Sharp Studio",
+    "date": "2026",
+    "role": "UI/UX design, end to end",
+    "description": "I designed the UI and UX of a client dashboard built to strengthen customer loyalty and retention.",
+    "tag": "UI/UX Design",
+    "link": "https://www.behance.net/gallery/240782103/UiUx-Dashboard-Sharp"
   },
   {
     "id": 2,
